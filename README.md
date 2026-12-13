@@ -4,7 +4,7 @@
 
 > **Technical pre-install check — not a substitute for a formal security audit.**
 
-![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: MIT](https://img.shields.io/badge/License-MIT-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
+![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-1F5BFF.svg) ![License: Free Sampler](https://img.shields.io/badge/License-Free%20Sampler-1F5BFF.svg) ![Dependencies: none](https://img.shields.io/badge/dependencies-none-1F5BFF.svg) ![Network: none](https://img.shields.io/badge/network-none-1F5BFF.svg)
 
 ## What it checks
 
@@ -79,4 +79,4 @@ python3 -m unittest discover -s tests -v
 
 ## License
 
-MIT for this Lite version, see [LICENSE](LICENSE). Security Check Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me
+Free to use, modify and share (Northline Systems Free Sampler License, see [LICENSE](LICENSE)); not for resale. Security Check Pro is a separate, paid product by Northline Systems. Questions: northlinesystems@proton.me

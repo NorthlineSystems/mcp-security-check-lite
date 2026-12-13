@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """MCP & Skill Security Check Lite - free pre-install check for MCP configs and agent skill folders.
-Northline Systems · MIT License · Pro version: https://payhip.com/b/GvAzD
+Northline Systems · Free Sampler License · Pro version: https://payhip.com/b/GvAzD
 Python 3.8+, standard library only. Offline (no network module is imported) and read-only.
 Technical pre-install check - not a substitute for a formal security audit.
 

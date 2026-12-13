@@ -10,7 +10,7 @@ Status: staged locally. Nothing pushed, no account created. Push the contents of
 | Description / About (181 chars, ≤ 350) | Free offline pre-install scanner for MCP configs and agent skills: plaintext secrets, unpinned npx/uvx, plain HTTP, curl | sh, hidden Unicode. Not a substitute for a security audit. |
 | Website | https://payhip.com/b/GvAzD |
 | Topics (12, GitHub allows up to 20) | `mcp` `model-context-protocol` `mcp-security` `mcp-server` `claude-code` `claude-desktop` `cursor` `agent-skills` `security-scanner` `supply-chain-security` `python` `ai-security` |
-| License | MIT (Lite code only; the Pro version is not in this repo) |
+| License | Northline Systems Free Sampler License v1.0 (not open source; Pro version is not in this repo) |
 | Issues | On (templates in `.github/ISSUE_TEMPLATE/`, blank issues off, link to Pro) |
 | Discussions | Off at launch |
 | CI | `.github/workflows/tests.yml` runs the tests on Python 3.8 and 3.12 |
