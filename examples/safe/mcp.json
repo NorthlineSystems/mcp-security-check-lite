@@ -1,0 +1,23 @@
+{
+  "mcpServers": {
+    "notes-db": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@demo-org/notes-mcp@1.4.2"
+      ],
+      "env": {
+        "NOTES_API_KEY": "${NOTES_API_KEY}"
+      }
+    },
+    "team-wiki": {
+      "url": "https://wiki.demo-company.invalid/mcp",
+      "headers": {
+        "Authorization": "Bearer ${WIKI_TOKEN}"
+      }
+    },
+    "local-tools": {
+      "url": "http://localhost:8765/mcp"
+    }
+  }
+}

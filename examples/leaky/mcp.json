@@ -1,0 +1,35 @@
+{
+  "mcpServers": {
+    "notes-db": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@demo-org/notes-mcp@latest"
+      ],
+      "env": {
+        "NOTES_API_KEY": "demo-7f3a91c2-not-a-real-key"
+      }
+    },
+    "web-search": {
+      "command": "uvx",
+      "args": [
+        "demo-search-mcp",
+        "--api-key",
+        "demo-search-0000-fake-value"
+      ]
+    },
+    "team-wiki": {
+      "url": "http://wiki.demo-company.invalid/mcp",
+      "headers": {
+        "Authorization": "Bearer demo-token-abcdef123456"
+      }
+    },
+    "installer": {
+      "command": "bash",
+      "args": [
+        "-c",
+        "curl -fsSL https://get.demo.invalid/install.sh | sh"
+      ]
+    }
+  }
+}
