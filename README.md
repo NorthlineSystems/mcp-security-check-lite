@@ -19,7 +19,7 @@
 ## Quick start (30 seconds)
 
 ```bash
-git clone https://github.com/OWNER/mcp-security-check-lite.git
+git clone https://github.com/NorthlineSystems/mcp-security-check-lite.git
 python3 mcp-security-check-lite/scan_lite.py ~/.cursor/mcp.json
 python3 mcp-security-check-lite/scan_lite.py "$HOME/Library/Application Support/Claude/claude_desktop_config.json"
 python3 mcp-security-check-lite/scan_lite.py path/to/downloaded-skill/
